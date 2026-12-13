@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T09:19:49.436167+00:00",
-  "db_snapshot": "2026-12-12 02:00:01 UTC+0900 (JST)",
+  "generated_at": "2026-12-13T07:28:08.292175+00:00",
+  "db_snapshot": "2026-12-13 02:00:01 UTC+0900 (JST)",
   "source_zip": "starrydata_dataset.zip",
   "totals": {
     "papers": 17654,
@@ -13,19 +13,19 @@
       "filename": "all_papers.csv.gz",
       "rows": 56701,
       "bytes": 9550026,
-      "sha256": "0c37816813551c989ca8b88d486958b8b56248744cf3409bbe373a260d15ae41"
+      "sha256": "7a8db8ca86ba385d0e7f03d6f63d57ed7190b1eff89c24edae3364983e70700c"
     },
     "samples": {
       "filename": "all_samples.csv.gz",
       "rows": 107506,
       "bytes": 4757306,
-      "sha256": "6211f43ce2cd5d5fd10b6e3e820b0eb8164bf4fe37ebea3dfb08400c8bc42113"
+      "sha256": "e1753a228a3f19ed5833f6f62ccffc18bdb0f6243c5e40a2e529e188925afffa"
     },
     "curves": {
       "filename": "all_curves.csv.gz",
       "rows": 241901,
       "bytes": 44163098,
-      "sha256": "3cd63f30a7fa0ea00940591a16fba014be7f4ef02aec56b11f2b160b83de07e1"
+      "sha256": "29b64bf2f889f68cd06a2ddf4d04ea6f1f3db750012902c0b438aa15df9c0796"
     }
   },
   "projects": {
@@ -34,19 +34,19 @@
         "filename": "AirBatteryMaterials_papers.csv.gz",
         "rows": 45,
         "bytes": 13496,
-        "sha256": "f49ecccc95cc6ecca7ad759244f8aedd488ee0ed8dc9dc2cd3baa736ab7b8b99"
+        "sha256": "d17d3dbf5b8834f73dbe6543ba75a2d8a5f96c7c57fbe2f983e50322f1a716b0"
       },
       "samples": {
         "filename": "AirBatteryMaterials_samples.csv.gz",
         "rows": 529,
         "bytes": 37243,
-        "sha256": "461d9cf301a19e382da60402536eb205b3c7844cf965cba105705a08671f7f8d"
+        "sha256": "0eebde7723c865132befbcdbbd671a61960163a63dba807264eb3ef51d7bc9a1"
       },
       "curves": {
         "filename": "AirBatteryMaterials_curves.csv.gz",
         "rows": 1176,
         "bytes": 225578,
-        "sha256": "f095ca84bd0e9f52fa5049bd5261b8aad1064ab6d60f361056144ab8d2166f77"
+        "sha256": "0559f422f885f5907a7b6037d08005ca69cb5b6495c09262e32e6d3e64fe5833"
       },
       "counts": {
         "papers": 45,
@@ -60,19 +60,19 @@
         "filename": "BatteryMaterials_papers.csv.gz",
         "rows": 1689,
         "bytes": 440521,
-        "sha256": "e37f237917053ff6720c245a3cfe5dd73b7c450740ddbb91479bd5adb661ad61"
+        "sha256": "cc38f4b8ccc2f63ca19e2716575c28d6eb19854105c5104189d780d050fda1fc"
       },
       "samples": {
         "filename": "BatteryMaterials_samples.csv.gz",
         "rows": 14087,
         "bytes": 1016412,
-        "sha256": "d72e23f9b239a8432d79151c7bf557fbde2f405b67c82754458d2b92ee4aa7a8"
+        "sha256": "8f7bc3fe0c5ed99de644d36f9825eff33af66e2492643f0ed596bead0a08582e"
       },
       "curves": {
         "filename": "BatteryMaterials_curves.csv.gz",
         "rows": 32586,
         "bytes": 6703253,
-        "sha256": "f5e364271b345e8f3d7b7547424eee4bb69b10c151148a24ab58168061b697b8"
+        "sha256": "1ef59490231c73a45d79efa9bcf429838218366563104cd909c50c10d91599eb"
       },
       "counts": {
         "papers": 1689,
@@ -86,19 +86,19 @@
         "filename": "CondensedMatter_papers.csv.gz",
         "rows": 808,
         "bytes": 154972,
-        "sha256": "41bf4ed285584102d06391315df2eec23cded8c4f6d8abc7d3101e556c802184"
+        "sha256": "27518dc5928fe53a8f387512ada5985f0978dce68486b10ed4061f0138203be3"
       },
       "samples": {
         "filename": "CondensedMatter_samples.csv.gz",
         "rows": 4409,
         "bytes": 117338,
-        "sha256": "8c94e95352a4c240910ded6c6c2b01c64fc079bd4aeb06b5e2b989dc998d7be2"
+        "sha256": "196a0404fd9eae5f63e55966961bca39c3c69096e5045e2e0c0db2d404d756d4"
       },
       "curves": {
         "filename": "CondensedMatter_curves.csv.gz",
         "rows": 6848,
         "bytes": 1340281,
-        "sha256": "8de0658481d1469948bf6da29bae223ae532d20624a036c349082de7903e394c"
+        "sha256": "3826d0cd356725ab32d50419bb650804ee76525e288bf3af0ebf0e0441e86ff8"
       },
       "counts": {
         "papers": 808,
@@ -112,19 +112,19 @@
         "filename": "DielectricMaterials_papers.csv.gz",
         "rows": 2208,
         "bytes": 319195,
-        "sha256": "350f6f1826b94faa704ba70effff69c7a7e86f70b88a5d2773cea39ca6fe4a8e"
+        "sha256": "8db5a042e60420bf3459689f708cdfb6234031fc273b51f097c1a9e5d1f9bb0a"
       },
       "samples": {
         "filename": "DielectricMaterials_samples.csv.gz",
         "rows": 9904,
         "bytes": 295811,
-        "sha256": "3e4604bf38a355c7e68f92f74dd2af82c8bbbda19b9ab66d64db7d588bbf259b"
+        "sha256": "70b599f276b925029f39a22d37ad600e5b078b4b0705d0eaa62c9f31aacf372e"
       },
       "curves": {
         "filename": "DielectricMaterials_curves.csv.gz",
         "rows": 16555,
         "bytes": 3466712,
-        "sha256": "f0c6c6afa3da89e9573d1e4966ac45c483b83116f5865e1322db671f91616d9f"
+        "sha256": "501cfb2bf468c915eb034ccb9c0b99bc933f13858c0122c6ade247ccf1e28df9"
       },
       "counts": {
         "papers": 2208,
@@ -138,19 +138,19 @@
         "filename": "GeneralDB_papers.csv.gz",
         "rows": 297,
         "bytes": 60411,
-        "sha256": "066de9fb349616b5badebd0d8fcc410630dd0fc4b5ec85dcc9a519a726ce6f1d"
+        "sha256": "1402d670d60fc2c026e4b50223b120686a45ccd094e3ed4866045eee2427c0b5"
       },
       "samples": {
         "filename": "GeneralDB_samples.csv.gz",
         "rows": 2158,
         "bytes": 74797,
-        "sha256": "b9a85f2066b27c0e443a4e7f665c718fffc2d292a988360e85dbaed67251676a"
+        "sha256": "c161a078a902bb091fa820532a63b4cfb5a1e91e7f37fb4303eedfb365acab09"
       },
       "curves": {
         "filename": "GeneralDB_curves.csv.gz",
         "rows": 7589,
         "bytes": 1052396,
-        "sha256": "d98e9f32fae2366cf1cafb654397dfc7a791f04d0768a0d11c7e72e6871fee92"
+        "sha256": "1f74b50ba67f6ccb2aeaa5d0fe6e514c12a38b9fe54c874efb38b4b32fcba47b"
       },
       "counts": {
         "papers": 297,
@@ -164,19 +164,19 @@
         "filename": "HighThermalConductivityMaterials_papers.csv.gz",
         "rows": 351,
         "bytes": 59406,
-        "sha256": "c3ad04bb954a554a979beb08c4100aadd4fb0e4e153ea3d4fb022b792c9144d5"
+        "sha256": "75a23e46c0559ca70900ece95dd03c03201090b4007ea2184a887685c1f3dd9e"
       },
       "samples": {
         "filename": "HighThermalConductivityMaterials_samples.csv.gz",
         "rows": 1737,
         "bytes": 49567,
-        "sha256": "76350e7d68314e253e6b57d45d7ff11b4274ea4163b505f4789029ad813f5646"
+        "sha256": "eae98012881a5234e31cdbbb2206e5eba35417de1be0e9d85a6f040b9be04f42"
       },
       "curves": {
         "filename": "HighThermalConductivityMaterials_curves.csv.gz",
         "rows": 2638,
         "bytes": 454876,
-        "sha256": "1170b1fea38750f9647342ac8c5b6f45f13163b9bfb71075771155678fa3a38e"
+        "sha256": "c1a6655c91c95ae0e17d9694c5ca7f63906903bc80886a5144e507c61ae84d63"
       },
       "counts": {
         "papers": 351,
@@ -190,19 +190,19 @@
         "filename": "Hypermaterial_papers.csv.gz",
         "rows": 272,
         "bytes": 38844,
-        "sha256": "da2c73c2e9a20b956c4533672139f28f8cfc353998ba5a707d985479839a0303"
+        "sha256": "b25d06c16abd676771f16af92947a761a584ea21c41111123d22cf7ff1fcbec8"
       },
       "samples": {
         "filename": "Hypermaterial_samples.csv.gz",
         "rows": 1525,
         "bytes": 62087,
-        "sha256": "fa2916bf466b0e962858e1f71f5fe44bd3766d8f01202cf506ebf782f02602c5"
+        "sha256": "3c4b49de5d6fd52dee427d65ed71912216a72a5ace58d606382c6ac1aa4943c9"
       },
       "curves": {
         "filename": "Hypermaterial_curves.csv.gz",
         "rows": 2509,
         "bytes": 720191,
-        "sha256": "df199f90b109698295e151d45bc3c897a2c222eb87463f0c3c4d4171ede05f31"
+        "sha256": "29c87a141980dfbb09ba8024f781aa5bc08e5c3dfad00905cd1aa32698695134"
       },
       "counts": {
         "papers": 272,
@@ -216,19 +216,19 @@
         "filename": "LowThermalConductivityMaterials_papers.csv.gz",
         "rows": 274,
         "bytes": 52281,
-        "sha256": "af0f3f43d1f5867b9dec95b0cceabbc8515dc383cfd1cf5a59d9666e32f90613"
+        "sha256": "381584299cfbfc8843025c46b979d5990826f4167712ee33c80f82b7d5520b61"
       },
       "samples": {
         "filename": "LowThermalConductivityMaterials_samples.csv.gz",
         "rows": 1654,
         "bytes": 62249,
-        "sha256": "2f4c6febbcc830b24db8a37fe46f0b8d14748f58e4bea89a11498e036f700911"
+        "sha256": "274bea0b76f4b8d18f8679a472bea9f6aa7fed02efd0fad8f273e32b00555c75"
       },
       "curves": {
         "filename": "LowThermalConductivityMaterials_curves.csv.gz",
         "rows": 3553,
         "bytes": 567724,
-        "sha256": "b30d4f8f032a1ea84c6a25eb95ecfacab73b496bb6e2c55e4e96f89f70d93df0"
+        "sha256": "dc0822446929952211654a531a640580afdf549f9b6a1f8e700b941b905f7303"
       },
       "counts": {
         "papers": 274,
@@ -242,19 +242,19 @@
         "filename": "MagneticMaterials_papers.csv.gz",
         "rows": 2250,
         "bytes": 419342,
-        "sha256": "93c44e39f2f7927c4e86b242f4f6f86d84887aac2cd89df2743bd7af0d4a6131"
+        "sha256": "203a20ea3a55652861bb36f3b04db447d97d661f8a6f682e7dbee9ef6c11a091"
       },
       "samples": {
         "filename": "MagneticMaterials_samples.csv.gz",
         "rows": 16656,
         "bytes": 906298,
-        "sha256": "ea6cb29ff68675d12ce32ead55171a25088e59710d20d13b391355f96e882704"
+        "sha256": "f762336dc4691e15a6ee954c4463081ecbced353c1941f5e9edffb7521c89204"
       },
       "curves": {
         "filename": "MagneticMaterials_curves.csv.gz",
         "rows": 17031,
         "bytes": 5177716,
-        "sha256": "7100b5ac4dc7725e851bfd8943a33edcca68a04e3188792beeb32500bd44531f"
+        "sha256": "67e4d78cd839dd3a5004809045b4c7779dd3d363cea8e633303dd8cc342f01c2"
       },
       "counts": {
         "papers": 2250,
@@ -268,19 +268,19 @@
         "filename": "OrganicThermoelectricMaterials_papers.csv.gz",
         "rows": 223,
         "bytes": 68542,
-        "sha256": "f794ce58ce3eec97f26f6c11fe89425f8a2da8722677552b2494922b8155634c"
+        "sha256": "f1dd150c152b432e6693a969dd61b4bc959514fa3d15c994e9da253f54733c55"
       },
       "samples": {
         "filename": "OrganicThermoelectricMaterials_samples.csv.gz",
         "rows": 1967,
         "bytes": 59978,
-        "sha256": "7dcadcaeee46a54164cc8c18a78e2b86bd12e8b412115c6fc7182dc322338afa"
+        "sha256": "f58f47459746a682f21859480d717b68832d0b0db50e31df4ca5ffd2896cec99"
       },
       "curves": {
         "filename": "OrganicThermoelectricMaterials_curves.csv.gz",
         "rows": 5419,
         "bytes": 255479,
-        "sha256": "de94b0a1b4eb1cb06671e1096a14b29e8ef41781c16929075b9e638d48078536"
+        "sha256": "b43bc1c4d17fdef8fa612c43726eb74f7808a8ae662a8b5247980fd76f756393"
       },
       "counts": {
         "papers": 223,
@@ -294,19 +294,19 @@
         "filename": "PiezoelectricMaterials_papers.csv.gz",
         "rows": 102,
         "bytes": 18495,
-        "sha256": "b872580df00aea961c6440a5c3feba6c895da4b13e0629d1e64ac2271f5f6323"
+        "sha256": "1c568be603c9430c102c1f6de9a9da3e3592eee5d82a352ad6f1061860f47b7f"
       },
       "samples": {
         "filename": "PiezoelectricMaterials_samples.csv.gz",
         "rows": 680,
         "bytes": 17175,
-        "sha256": "15fccc03d1e2dc910f8f7a3bda3622cc10bc59f0a540107ede0d7e0a30e410b7"
+        "sha256": "bc7b0b26e74627ebaf23d0941898f034062831d94843d5b17c134bfbf5205486"
       },
       "curves": {
         "filename": "PiezoelectricMaterials_curves.csv.gz",
         "rows": 1036,
         "bytes": 454710,
-        "sha256": "b308bfeb4f5f4ed7f99457be5e3ce796f16252ccd758f055d36f9063250ab1b7"
+        "sha256": "e42b9ea45cb519dc503027b3a676b01f630509433af4d00c72870d222b46ea1d"
       },
       "counts": {
         "papers": 102,
@@ -320,19 +320,19 @@
         "filename": "Resistor_papers.csv.gz",
         "rows": 785,
         "bytes": 146556,
-        "sha256": "e95276f71a8594caf992efebc44d5dc3a7971ab03940cd2420656be8f268798e"
+        "sha256": "e03cfc208e4e90027be3f76db5d4316d8372c461d764a2cf3e1273a79d15700d"
       },
       "samples": {
         "filename": "Resistor_samples.csv.gz",
         "rows": 3776,
         "bytes": 92919,
-        "sha256": "2034b82d142ec652040065032b56f7c5a25eec8785d384eb555b4df0af91fbba"
+        "sha256": "f2caa6ba6ee965dbcec9e75750c72ca2a48dafecb86f7637dbb6f1d66f108ddc"
       },
       "curves": {
         "filename": "Resistor_curves.csv.gz",
         "rows": 4627,
         "bytes": 692762,
-        "sha256": "fe4c56d922330cbdd6f4eae0fcc3035fd50745c50d95cd07e6542e90659df423"
+        "sha256": "291fb8e9adc44862323aa2936ed0ca0641a15eee30f53e4ae9b33d163258822c"
       },
       "counts": {
         "papers": 785,
@@ -346,19 +346,19 @@
         "filename": "SolidStateBatteryMaterials_papers.csv.gz",
         "rows": 109,
         "bytes": 27255,
-        "sha256": "94d7ffd17b27a8909687c0960049bf6a13dac1cab6867d6f22e13f08cd23a66f"
+        "sha256": "193bebe1b7851ea6684b9780182b4b54c38f6cba959e69c601ee708a766117b6"
       },
       "samples": {
         "filename": "SolidStateBatteryMaterials_samples.csv.gz",
         "rows": 967,
         "bytes": 20716,
-        "sha256": "1c47df4ada817e6d4aa05fa0301e5e40a91d20bf5ae9d0ed6a19e02c871cd81a"
+        "sha256": "34ae4222c937b1332ea3dd5225c9e32fa77d94050796bda7cc2f94ea1b4e195c"
       },
       "curves": {
         "filename": "SolidStateBatteryMaterials_curves.csv.gz",
         "rows": 2002,
         "bytes": 395228,
-        "sha256": "d83f8b2f3312bef12fd622ee295918a35b2555423bcc031e380b2b8971962b70"
+        "sha256": "73e1370b63aae1637b45a2c45c3ed38d5b7eb5235efe96bde6ab745aa93393a7"
       },
       "counts": {
         "papers": 109,
@@ -372,19 +372,19 @@
         "filename": "ThermoelectricMaterials_papers.csv.gz",
         "rows": 9607,
         "bytes": 1492684,
-        "sha256": "ae2cd2bd7bf6576a76cf5d2b85d1155ad41fd3fa7e0c087b70b70a68543377c8"
+        "sha256": "3ddcf13af4367bc1fa39852ccedcafcf88056e27d25bcd22cd3a196e1b9ca6de"
       },
       "samples": {
         "filename": "ThermoelectricMaterials_samples.csv.gz",
         "rows": 56078,
         "bytes": 2111753,
-        "sha256": "21eb111179d3fcb91e04c9bc89710ff486dee94d04d7f232faf59f35740c198d"
+        "sha256": "4dd9cfd0b42d9af8c5aace8bd29ffa0d668158c98f771a2708c45dbe01746e22"
       },
       "curves": {
         "filename": "ThermoelectricMaterials_curves.csv.gz",
         "rows": 160047,
         "bytes": 25698222,
-        "sha256": "a5919de3b35e2a578f692cc920fc12b011073c35972fdb138a751a579450c326"
+        "sha256": "d20d337e4f4aa882ec108e3e30af2ef4db209b89a4c87025c985ba380bde6b60"
       },
       "counts": {
         "papers": 9607,
